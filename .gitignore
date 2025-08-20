@@ -1,0 +1,35 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# macOS
+.DS_Store
+
+# Python packaging
+build/
+dist/
+*.egg-info/
+
+# Logs
+logs/
+*.log
+
+# Training artifacts
+q_table.npy
+dqn_model.pth
+
+# IDEs / Editors
+.idea/
+.vscode/
+
+# Sounds (optional large assets)
+sounds/*.wav
+sounds/*.mp3
+
+
